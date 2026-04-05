@@ -1,0 +1,49 @@
+<!-- 1.first button inc increase the font size by 1px of paragraph every 100ms second upto 200 px 
+     2. another button dec decrement the font size by 1 px every 100 ms upto 20 px
+     3.third button stop instently stops inc or dec
+     initialy fontsize of para is 18 px and it has color green-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="a">Hello world</p>
+    <button onclick="inc()">INC</button>
+    <button onclick="dec()">DEC</button>
+    <button onclick="stop()">STOP</button>
+<script>
+    fs=18;
+    function setf(fs)
+    {
+        var p=document.getElementById("a");
+        p.style.fontSize=fs+"px";
+        p.style.color="green";
+        
+    }
+    function inc()
+    {
+        test=setInterval(()=>{
+            if(fs<100){
+                setf(++fs);
+            }
+        },100);
+    }
+    function dec()
+    {
+       test= setInterval(()=>{
+            if(fs>20){
+                setf(--fs);
+            }
+        },100);
+    }
+    function stop(){
+        clearInterval(test)
+    }
+    setf()
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+call back functions are use to syncronous to  asyncrounous code 
+ node having single thread v8 - engine
+  single thread have 2 function setInterval(f(),2000) and setTimeout(f(),2000)
+   setInterval(f(),2000) this can run program infinite time after every 2 second 
+   setTimeout is run after every 2 second as give time 
+
+   MODULES =>
+   const fs=require("fs"); we have to write module name in (" ") 
+   FILES:
+   C=create,write
+   R=Read
+   D=Delete
+   copy
+   rename
+
+   Folder:
+   1.create
+   2.Delete
+
+   File=>
+    for read file:
+     var data=fs.readFileSync("a1.txt","utf-8");
+    for write:
+    var Data=fs.writeFileSync("a2.txt","Hello universe \n Good morning!","utf-8")
+    in this if file is available then it will write in the file other wise this will create a file 
+    and also encoding is not require this will take default utf-8 encoding
+
+    for append:
+    fs.appendFileSync("a2.txt","I am adding text");
+    same as a write function

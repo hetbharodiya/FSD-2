@@ -1,0 +1,19 @@
+https://video.google.com:80/abc/home.html?a="dhruvi"#test
+
+https=protocole
+video subdomain
+google.com=domain
+:80=port no
+home.html=pathname
+dhruvi=query
+# test=hash/gragment
+
+
+
+normal text => text/plain
+html =>text/html
+css=>text/css
+json=>application/json
+js=>application/js
+jpeg=>image/jpeg
+gif=>image/gif

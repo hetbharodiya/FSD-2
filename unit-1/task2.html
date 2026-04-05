@@ -1,0 +1,23 @@
+<!-- write one json string with date property and print date in h1 tag when click Me button is click   -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="myid"></h1>
+    <button onclick="f()"> Click Me</button>
+    <script>
+        function f(){
+            var obj={"DOB":"2002-05-30"};
+            var d=new Date(obj.DOB);
+            document.getElementById("myid").innerText=d;
+        }
+    </script>
+</body>
+</html>
+
+

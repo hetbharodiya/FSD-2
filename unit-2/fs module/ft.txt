@@ -1,0 +1,2 @@
+[{"name":"circle","diameter":8},{"name":"squre","side":10}]
+perimeter of circle is &25.12 & sqare is 40

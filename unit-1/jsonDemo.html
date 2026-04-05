@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON DEMO</title>
+</head>
+<body>
+<script>
+    var p={"last name":"xyz",
+         "name":"abc",
+         "marks":50,
+         "age":20,
+         "subject":{"s1":"FSD","s2":"TOC"},
+         "marks1":[10,20,30]};
+
+         console.log("your last name is : " + p["last name"]);
+         console.log("you are studying  : " + p.subject.s1)
+         console.log("marks of TOC are  : "+p.marks1[2])
+         console.log(`marks of ${p.subject.s2} are ${p.marks1[2]}`);
+</script>
+</body>
+</html>
